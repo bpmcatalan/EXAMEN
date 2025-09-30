@@ -1,0 +1,106 @@
+.mayordiv {
+    width: auto;
+    height: auto;   
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+.div1{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-column: 1fr 1fr;
+}
+.div2{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}
+.div3{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr 1fr;
+}
+.div4{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}
+.div5{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}   
+.div6{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}
+.div7{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr; 
+}
+.div8{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}   
+.div9{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}   
+.div10{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}   
+.div11{
+    border: 1px black solid;
+    width: 500px;
+    height: 250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+}
